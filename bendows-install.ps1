@@ -41,6 +41,8 @@ try {
         winget install 15722UsefulApp.WorkspaceLauncherForVSCode -s winget
         winget install yt-dlp.yt-dlp -s winget
         winget install calibre.calibre -s winget
+
+        Invoke-RestMethod https://antigravity.google/cli/install.ps1 | Invoke-Expression
         
         mkdir -p ~/.pi/agent
         ln -sf "$PWD"/.pi/agent/skills/ ~/.pi/agent/skills
